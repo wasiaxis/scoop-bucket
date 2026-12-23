@@ -1,0 +1,19 @@
+name: test
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-latest
+    steps:
+      - name: Install from this bucket
+        shell: pwsh
+        run: |
+          iex "& {$(irm get.scoop.sh)} -RunAsAdmin"
+          $env:PATH = "$env:USERPROFILE\scoop\shims;$env:PATH"
+          scoop install git
+          scoop bucket add wasiaxis https://github.com/wasiaxis/scoop-bucket
+          scoop install limitrelay
+          limitrelay --help
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          limitrelay --json
