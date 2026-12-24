@@ -15,5 +15,6 @@ jobs:
           scoop bucket add wasiaxis https://github.com/wasiaxis/scoop-bucket
           scoop install limitrelay
           limitrelay --help
+          lmr --help
           if ($LASTEXITCODE -ne 0) { exit 1 }
           limitrelay --json
