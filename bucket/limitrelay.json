@@ -1,12 +1,12 @@
 {
-  "version": "0.13.1",
+  "version": "0.13.2",
   "description": "AI coding limits under any CLI, with relay and account switching",
   "homepage": "https://github.com/wasiaxis/limitrelay",
   "license": "Apache-2.0",
   "depends": "nodejs",
-  "url": "https://github.com/wasiaxis/limitrelay/archive/refs/tags/v0.13.1.tar.gz",
-  "hash": "203a27f7db6854d8fbaeabbbf97d807218f478ef0a5fc44349039a08b5a72dab",
-  "extract_dir": "limitrelay-0.13.1",
+  "url": "https://github.com/wasiaxis/limitrelay/archive/refs/tags/v0.13.2.tar.gz",
+  "hash": "d10fbe44a243c23b7dc611a2b47d9aa1d734caeac6b78e1af95982ad1653b56a",
+  "extract_dir": "limitrelay-0.13.2",
   "pre_install": [
     "Set-Content \"$dir\\limitrelay.cmd\" '@node \"%~dp0bin\\limitrelay.js\" %*' -Encoding Ascii",
     "Set-Content \"$dir\\lmr.cmd\" '@node \"%~dp0bin\\limitrelay.js\" %*' -Encoding Ascii"
